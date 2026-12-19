@@ -1,1 +1,9 @@
-{"versionCode":280,"versionName":"5.60","apk":"https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"}
+{
+ "versionCode": 281,
+ "versionName": "5.61",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/ac7a507f755020e70e454dfeaaf416a433095910/Hassala.apk",
+ "mirrors": [
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@ac7a507f755020e70e454dfeaaf416a433095910/Hassala.apk",
+  "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
+ ]
+}
