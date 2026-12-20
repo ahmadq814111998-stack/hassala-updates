@@ -1,1 +1,10 @@
-{"versionCode":280,"versionName":"5.60","apk":"https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"}
+{
+ "versionCode": 282,
+ "versionName": "5.62",
+ "notes": "السلفة تلقى التحويل المسجل مصروف وتربطه بها",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/b0b3e042ca16d26ab46f38d428877a2c4e175e65/Hassala.apk",
+ "mirrors": [
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@b0b3e042ca16d26ab46f38d428877a2c4e175e65/Hassala.apk",
+  "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
+ ]
+}
