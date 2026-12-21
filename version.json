@@ -1,10 +1,10 @@
 {
- "versionCode": 288,
- "versionName": "5.68",
- "notes": "سيارتي: الكلفة الحقيقية، تذكير التأمين والدفتر، وتغيير الزيت من المصروف",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/da8882e6c7ff2643f52cb7b7f222e1b8d1cb6a85/Hassala.apk",
+ "versionCode": 289,
+ "versionName": "5.69",
+ "notes": "تختار سيارتك من قايمة: الشركة والموديل والسنة",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/01038bbb72fd2ebdcc2d2f51a28c1ae5a1429a49/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@da8882e6c7ff2643f52cb7b7f222e1b8d1cb6a85/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@01038bbb72fd2ebdcc2d2f51a28c1ae5a1429a49/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
