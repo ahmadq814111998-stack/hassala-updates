@@ -1,10 +1,10 @@
 {
- "versionCode": 287,
- "versionName": "5.67",
- "notes": "تصليح المزامنة: الجهازين يصيرون نفس الشي، والتعديل قبل لا تسكّر ينرفع",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/0243036be78e7b1e8f4da60f3f084a1e5c4cb094/Hassala.apk",
+ "versionCode": 288,
+ "versionName": "5.68",
+ "notes": "سيارتي: الكلفة الحقيقية، تذكير التأمين والدفتر، وتغيير الزيت من المصروف",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/da8882e6c7ff2643f52cb7b7f222e1b8d1cb6a85/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@0243036be78e7b1e8f4da60f3f084a1e5c4cb094/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@da8882e6c7ff2643f52cb7b7f222e1b8d1cb6a85/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
