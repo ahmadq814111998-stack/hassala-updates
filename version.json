@@ -1,10 +1,10 @@
 {
- "versionCode": 283,
- "versionName": "5.63",
- "notes": "الرئيسية تتغير حسب المعاش: بدايته توزيع، وقبله اللي عليك؛ وأشياء الزواج تختفي",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/2cfb5bce6887d994ccfbbe68c965375cbd17c9eb/Hassala.apk",
+ "versionCode": 284,
+ "versionName": "5.64",
+ "notes": "الكروت ما تختفي، تنزل تحت «عرض المزيد»، وسطر يقولك ليش الترتيب تغير",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/dc5695447e4d5393a59299ad34929ddbfcb2ec90/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@2cfb5bce6887d994ccfbbe68c965375cbd17c9eb/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@dc5695447e4d5393a59299ad34929ddbfcb2ec90/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
