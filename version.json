@@ -1,10 +1,10 @@
 {
- "versionCode": 285,
- "versionName": "5.65",
- "notes": "أداة تجهيز البيت تختفي بعد لين تحط خطة زواج",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/73b9001243145457ad1d5a0bdf3619615325c0c9/Hassala.apk",
+ "versionCode": 286,
+ "versionName": "5.66",
+ "notes": "فوق الميزانيات: مجموعها من معاشك وكم يبقى للادخار",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/a79fbe9097aa333068543cee3811476fedcd8314/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@73b9001243145457ad1d5a0bdf3619615325c0c9/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@a79fbe9097aa333068543cee3811476fedcd8314/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
