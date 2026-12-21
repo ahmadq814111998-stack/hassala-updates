@@ -1,10 +1,10 @@
 {
- "versionCode": 286,
- "versionName": "5.66",
- "notes": "فوق الميزانيات: مجموعها من معاشك وكم يبقى للادخار",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/a79fbe9097aa333068543cee3811476fedcd8314/Hassala.apk",
+ "versionCode": 287,
+ "versionName": "5.67",
+ "notes": "تصليح المزامنة: الجهازين يصيرون نفس الشي، والتعديل قبل لا تسكّر ينرفع",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/0243036be78e7b1e8f4da60f3f084a1e5c4cb094/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@a79fbe9097aa333068543cee3811476fedcd8314/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@0243036be78e7b1e8f4da60f3f084a1e5c4cb094/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
