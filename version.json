@@ -1,10 +1,10 @@
 {
- "versionCode": 284,
- "versionName": "5.64",
- "notes": "الكروت ما تختفي، تنزل تحت «عرض المزيد»، وسطر يقولك ليش الترتيب تغير",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/dc5695447e4d5393a59299ad34929ddbfcb2ec90/Hassala.apk",
+ "versionCode": 285,
+ "versionName": "5.65",
+ "notes": "أداة تجهيز البيت تختفي بعد لين تحط خطة زواج",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/73b9001243145457ad1d5a0bdf3619615325c0c9/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@dc5695447e4d5393a59299ad34929ddbfcb2ec90/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@73b9001243145457ad1d5a0bdf3619615325c0c9/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
