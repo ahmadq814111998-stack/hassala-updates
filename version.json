@@ -1,10 +1,10 @@
 {
- "versionCode": 290,
- "versionName": "5.70",
- "notes": "رسائل البنك بأي عملة (الدينار العراقي وغيره) تنقرا وتتحول للدينار، والبطاقة تنعرف من الرصيد",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/f332d5bb1bb3c42b37592121f038f9faf8aa1d71/Hassala.apk",
+ "versionCode": 291,
+ "versionName": "5.71",
+ "notes": "سداد الفيزا ما ينحسب مرتين، تقويم الصرف يطلع على طول، واختصارات بالضغط المطوّل على الأيقونة",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/c1c00ad4f203a760115b1da587708d2c5044cad8/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@f332d5bb1bb3c42b37592121f038f9faf8aa1d71/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@c1c00ad4f203a760115b1da587708d2c5044cad8/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
