@@ -1,10 +1,10 @@
 {
- "versionCode": 292,
- "versionName": "5.72",
- "notes": "رسائل المرتجع وسحب الكاش تنقرا صح، رقم سري للنسخة الاحتياطية، وتصليح الوضع الليلي",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/26d81a539a8bc8b7a7a131b09529959a48d04671/Hassala.apk",
+ "versionCode": 293,
+ "versionName": "5.73",
+ "notes": "زر فك المرتجع، مراجعة الرسايل أوضح، و«تقدر تصرف» مرة وحدة بالرئيسية",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/23c2f13f681549426eb58021ca39d7bf0ac4de33/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@26d81a539a8bc8b7a7a131b09529959a48d04671/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@23c2f13f681549426eb58021ca39d7bf0ac4de33/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
