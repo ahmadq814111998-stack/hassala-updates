@@ -1,10 +1,10 @@
 {
- "versionCode": 295,
- "versionName": "5.75",
- "notes": "كشف البنك يعدل تاريخ العمليات اللي انسجلت بيوم ثاني",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/308e5a4a0512d598ee5245f6f8889755063f93fe/Hassala.apk",
+ "versionCode": 296,
+ "versionName": "5.76",
+ "notes": "اللي دفعته لعائلتك وما رجّعوه صار بالسلف، وتختار منو",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/0e74e2c3d702bb5ee07c1ef71d90c93616f5066a/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@308e5a4a0512d598ee5245f6f8889755063f93fe/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@0e74e2c3d702bb5ee07c1ef71d90c93616f5066a/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
