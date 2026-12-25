@@ -1,10 +1,10 @@
 {
- "versionCode": 293,
- "versionName": "5.73",
- "notes": "زر فك المرتجع، مراجعة الرسايل أوضح، و«تقدر تصرف» مرة وحدة بالرئيسية",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/23c2f13f681549426eb58021ca39d7bf0ac4de33/Hassala.apk",
+ "versionCode": 294,
+ "versionName": "5.74",
+ "notes": "تحويل حسابك ما عاد يتكرر، وفلوس السلفة اللي ترجع تنربط بالسلفة بدل الدخل",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/a9d0e9f15730fafb31ca2a02505e86ac6bdf6216/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@23c2f13f681549426eb58021ca39d7bf0ac4de33/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@a9d0e9f15730fafb31ca2a02505e86ac6bdf6216/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
