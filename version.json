@@ -1,10 +1,10 @@
 {
- "versionCode": 294,
- "versionName": "5.74",
- "notes": "تحويل حسابك ما عاد يتكرر، وفلوس السلفة اللي ترجع تنربط بالسلفة بدل الدخل",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/a9d0e9f15730fafb31ca2a02505e86ac6bdf6216/Hassala.apk",
+ "versionCode": 295,
+ "versionName": "5.75",
+ "notes": "كشف البنك يعدل تاريخ العمليات اللي انسجلت بيوم ثاني",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/308e5a4a0512d598ee5245f6f8889755063f93fe/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@a9d0e9f15730fafb31ca2a02505e86ac6bdf6216/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@308e5a4a0512d598ee5245f6f8889755063f93fe/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
