@@ -1,10 +1,10 @@
 {
- "versionCode": 296,
- "versionName": "5.76",
- "notes": "اللي دفعته لعائلتك وما رجّعوه صار بالسلف، وتختار منو",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/0e74e2c3d702bb5ee07c1ef71d90c93616f5066a/Hassala.apk",
+ "versionCode": 297,
+ "versionName": "5.77",
+ "notes": "زر 🧭 فوق: كل ميزات التطبيق ووين تلقاها",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/86f788ebdc850703896c53e592f0122119140db1/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@0e74e2c3d702bb5ee07c1ef71d90c93616f5066a/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@86f788ebdc850703896c53e592f0122119140db1/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
