@@ -1,10 +1,10 @@
 {
- "versionCode": 306,
- "versionName": "5.86",
- "notes": "التحديثات تطلع لك أسرع بدون تأخير",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/fd1858e1b854438162b96bcb9dc2c8ab2822a736/Hassala.apk",
+ "versionCode": 307,
+ "versionName": "5.87",
+ "notes": "العمليات مرتبة أكثر، وزر تأكيد نزول المعاش",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/e6c23e2b25582faccefe955766181c9bf5abd3ff/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@fd1858e1b854438162b96bcb9dc2c8ab2822a736/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@e6c23e2b25582faccefe955766181c9bf5abd3ff/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
