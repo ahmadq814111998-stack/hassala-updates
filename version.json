@@ -1,10 +1,10 @@
 {
- "versionCode": 309,
- "versionName": "5.89",
- "notes": "🔧 اضبط حسابي: المعاش والقسط والرصيد بخطوة وحدة",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/3296e56512b2a3f24bc1090f5de5bb12b3299774/Hassala.apk",
+ "versionCode": 310,
+ "versionName": "5.90",
+ "notes": "مزامنة أجهزتك أضبط: الجهاز القديم ما يرجّع بيانات قديمة",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/dd5a0de2cdbfe532f83dd662585e668e3cf6ca97/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@3296e56512b2a3f24bc1090f5de5bb12b3299774/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@dd5a0de2cdbfe532f83dd662585e668e3cf6ca97/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
