@@ -1,10 +1,10 @@
 {
- "versionCode": 308,
- "versionName": "5.88",
- "notes": "قسط السيارة ما ينسجل إذا رصيدك ما يكفي، وزر «ما انخصم»",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/0f26ee32e0384a94f9f3dd33795ebf3f7fb7a59f/Hassala.apk",
+ "versionCode": 309,
+ "versionName": "5.89",
+ "notes": "🔧 اضبط حسابي: المعاش والقسط والرصيد بخطوة وحدة",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/3296e56512b2a3f24bc1090f5de5bb12b3299774/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@0f26ee32e0384a94f9f3dd33795ebf3f7fb7a59f/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@3296e56512b2a3f24bc1090f5de5bb12b3299774/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
