@@ -1,10 +1,10 @@
 {
- "versionCode": 300,
- "versionName": "5.80",
- "notes": "تصليح التقرير الشهري: الأصول مو مصروف، وأرقام أوضح",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/250656d8fefe38ee0989a7742d9b033bf06e8240/Hassala.apk",
+ "versionCode": 301,
+ "versionName": "5.81",
+ "notes": "القسط يتأجل إذا رصيدك ما يكفي",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/228db1ccb896c4a281e2a0a6471fdd9411884f4d/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@250656d8fefe38ee0989a7742d9b033bf06e8240/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@228db1ccb896c4a281e2a0a6471fdd9411884f4d/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
