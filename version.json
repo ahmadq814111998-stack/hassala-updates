@@ -1,10 +1,10 @@
 {
- "versionCode": 307,
- "versionName": "5.87",
- "notes": "العمليات مرتبة أكثر، وزر تأكيد نزول المعاش",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/e6c23e2b25582faccefe955766181c9bf5abd3ff/Hassala.apk",
+ "versionCode": 308,
+ "versionName": "5.88",
+ "notes": "قسط السيارة ما ينسجل إذا رصيدك ما يكفي، وزر «ما انخصم»",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/0f26ee32e0384a94f9f3dd33795ebf3f7fb7a59f/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@e6c23e2b25582faccefe955766181c9bf5abd3ff/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@0f26ee32e0384a94f9f3dd33795ebf3f7fb7a59f/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
