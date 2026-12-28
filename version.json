@@ -1,10 +1,10 @@
 {
- "versionCode": 303,
- "versionName": "5.83",
- "notes": "«خطتي» أقصر: كل كرت سطر واحد فيه أهم رقم، تضغطه يفتح",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/c5db7c88540d92d35489e916e3b07d256c67c9fa/Hassala.apk",
+ "versionCode": 304,
+ "versionName": "5.84",
+ "notes": "بنزين سيارتك: النوع والسعر وفُل التانكي حسب السيارة",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/7d08dcd7da7002068fe025a95c843a2aaa5d9dc4/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@c5db7c88540d92d35489e916e3b07d256c67c9fa/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@7d08dcd7da7002068fe025a95c843a2aaa5d9dc4/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
