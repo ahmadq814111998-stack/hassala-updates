@@ -1,10 +1,10 @@
 {
- "versionCode": 301,
- "versionName": "5.81",
- "notes": "القسط يتأجل إذا رصيدك ما يكفي",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/228db1ccb896c4a281e2a0a6471fdd9411884f4d/Hassala.apk",
+ "versionCode": 302,
+ "versionName": "5.82",
+ "notes": "المعاش إذا تأخر ما ينحسب لين تأكد نزوله، والقسط المؤجل يطلع فوق دايماً، ومقارنة التقرير بنفس عدد الأيام",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/e6f2b8d9b475c16ffb6ff6c5f948c47aa0457e6c/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@228db1ccb896c4a281e2a0a6471fdd9411884f4d/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@e6f2b8d9b475c16ffb6ff6c5f948c47aa0457e6c/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
