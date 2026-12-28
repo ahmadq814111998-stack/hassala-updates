@@ -1,10 +1,10 @@
 {
- "versionCode": 305,
- "versionName": "5.85",
- "notes": "زر يخفي نصيحة التوفير بكرت البنزين",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/1d60de37a7b8d2bbab13b8b3901c9d27748c6005/Hassala.apk",
+ "versionCode": 306,
+ "versionName": "5.86",
+ "notes": "التحديثات تطلع لك أسرع بدون تأخير",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/fd1858e1b854438162b96bcb9dc2c8ab2822a736/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@1d60de37a7b8d2bbab13b8b3901c9d27748c6005/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@fd1858e1b854438162b96bcb9dc2c8ab2822a736/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
