@@ -1,10 +1,10 @@
 {
- "versionCode": 310,
- "versionName": "5.90",
- "notes": "مزامنة أجهزتك أضبط: الجهاز القديم ما يرجّع بيانات قديمة",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/dd5a0de2cdbfe532f83dd662585e668e3cf6ca97/Hassala.apk",
+ "versionCode": 311,
+ "versionName": "5.91",
+ "notes": "المزامنة بدون خطوات: حالتها فوق تحت اسم التطبيق",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/b52fd5d0ebd56bc8d71f17322db7ec2cb2551031/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@dd5a0de2cdbfe532f83dd662585e668e3cf6ca97/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@b52fd5d0ebd56bc8d71f17322db7ec2cb2551031/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
