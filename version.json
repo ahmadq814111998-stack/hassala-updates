@@ -1,10 +1,10 @@
 {
- "versionCode": 313,
- "versionName": "5.93",
- "notes": "الرسائل القديمة ما تخرب رصيدك، والفيزا تبين كم عليك",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/1ef33f80c9890ef052b7a666615511a7e8796db9/Hassala.apk",
+ "versionCode": 314,
+ "versionName": "5.94",
+ "notes": "زيادة المعاش تنحجز مرة وحدة بس",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/6cd429697a0cd91b44ef8f0d802a8d7f5d2b054d/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@1ef33f80c9890ef052b7a666615511a7e8796db9/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@6cd429697a0cd91b44ef8f0d802a8d7f5d2b054d/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
