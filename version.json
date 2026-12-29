@@ -1,10 +1,10 @@
 {
- "versionCode": 312,
- "versionName": "5.92",
- "notes": "مستشارك أذكى: يقسم لك المعاش ويقولك إذا يكفيك",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/f986ed36567eb9f77c73c631f36565a14af863b8/Hassala.apk",
+ "versionCode": 313,
+ "versionName": "5.93",
+ "notes": "الرسائل القديمة ما تخرب رصيدك، والفيزا تبين كم عليك",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/1ef33f80c9890ef052b7a666615511a7e8796db9/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@f986ed36567eb9f77c73c631f36565a14af863b8/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@1ef33f80c9890ef052b7a666615511a7e8796db9/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ]
 }
