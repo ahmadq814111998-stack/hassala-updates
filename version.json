@@ -1,10 +1,10 @@
 {
- "versionCode": 314,
- "versionName": "5.94",
- "notes": "زيادة المعاش تنحجز مرة وحدة بس",
- "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/6cd429697a0cd91b44ef8f0d802a8d7f5d2b054d/Hassala.apk",
+ "versionCode": 315,
+ "versionName": "5.95",
+ "notes": "الفاتورة المتأخرة تطلع أول، ورقم ادخار واحد بكل التطبيق",
+ "apk": "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/c56cca4b6c740f134094488d5c67f2ec5d2e943a/Hassala.apk",
  "mirrors": [
-  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@6cd429697a0cd91b44ef8f0d802a8d7f5d2b054d/Hassala.apk",
+  "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@c56cca4b6c740f134094488d5c67f2ec5d2e943a/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
  ],
  "fuel": {
