@@ -38,6 +38,14 @@ def main():
         mirrors.append(f"https://cdn.jsdelivr.net/gh/{repo}@{sha}/{apk}")
     mirrors.append(f"https://raw.githubusercontent.com/{repo}/main/{apk}")
     o["mirrors"] = mirrors
+    # extra data the app reads from here (Hassala fuel prices) survives a release
+    try:
+        with open(os.path.join(root, files[0]), encoding="utf-8") as fh:
+            old = json.load(fh)
+        if "fuel" in old:
+            o["fuel"] = old["fuel"]
+    except (OSError, ValueError):
+        pass
     for f in files:
         with open(os.path.join(root, f), "w", encoding="utf-8") as fh:
             json.dump(o, fh, ensure_ascii=False, indent=1)

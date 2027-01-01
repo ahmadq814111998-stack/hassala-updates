@@ -6,5 +6,11 @@
  "mirrors": [
   "https://cdn.jsdelivr.net/gh/ahmadq814111998-stack/hassala-updates@6cd429697a0cd91b44ef8f0d802a8d7f5d2b054d/Hassala.apk",
   "https://raw.githubusercontent.com/ahmadq814111998-stack/hassala-updates/main/Hassala.apk"
- ]
+ ],
+ "fuel": {
+  "91": 85,
+  "95": 105,
+  "98": 275,
+  "at": "2026-12-29"
+ }
 }
